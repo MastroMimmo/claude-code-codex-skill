@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Codex auth (NEVER commit)
+auth.json
+.codex/
+
+# Temp files
+/tmp/
+*.log
